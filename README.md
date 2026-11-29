@@ -1,7 +1,5 @@
 # Mahmoud Berkoti
 
----
-
 > *Security research & engineering.*
 
 — **CURRENTLY**
