@@ -18,4 +18,3 @@ Security Engineering Intern at Tesla. Studying Computer Science at Carleton Univ
 
 ---
 
-<sub>issue №01 · 2026 · Mahmoud Berkoti</sub>
