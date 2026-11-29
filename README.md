@@ -14,9 +14,7 @@ Security Engineering Intern at Tesla. Studying Computer Science at Carleton Univ
 
 — **WORK**
 
-1. **[Diakrisis](https://github.com/Mahmoud-Berkoti/Diakrisis)** - defensive LLM fine-tuning to study prompt injection resistance in AI code review.
-2. **[Vigil](https://github.com/Mahmoud-Berkoti/Vigil)** — BGP monitoring for route hijacks, leaks, and invalid announcements.
-3. **[Fulcrum](https://github.com/Mahmoud-Berkoti/Fulcrum)** — An OpenFlow controller for topology discovery and intent-based networking.
+**[Diakrisis](https://github.com/Mahmoud-Berkoti/Diakrisis)** - defensive LLM fine-tuning to study prompt injection resistance in AI code review.
 
 ---
 
